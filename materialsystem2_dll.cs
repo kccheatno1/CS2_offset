@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-11-24 00:15:43.268000400 UTC
+// 2026-12-08 20:30:36.315262 UTC
 
 namespace CS2Dumper.Schemas {
     // Module: materialsystem2.dll
