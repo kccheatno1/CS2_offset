@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-08 20:30:36.315262 UTC
+// 2026-12-17 06:33:23.931518800 UTC
 
 namespace CS2Dumper.Interfaces {
     // Module: animationsystem.dll
@@ -92,11 +92,11 @@ namespace CS2Dumper.Interfaces {
     }
     // Module: materialsystem2.dll
     public static class Materialsystem2Dll {
-        public const nint FontManager_001 = 0x1638E0;
-        public const nint MaterialUtils_001 = 0x14BD30;
-        public const nint PostProcessingSystem_001 = 0x14BC60;
-        public const nint TextLayout_001 = 0x14BCC0;
-        public const nint VMaterialSystem2_001 = 0x163530;
+        public const nint FontManager_001 = 0x183910;
+        public const nint MaterialUtils_001 = 0x16BD30;
+        public const nint PostProcessingSystem_001 = 0x16BC60;
+        public const nint TextLayout_001 = 0x16BCC0;
+        public const nint VMaterialSystem2_001 = 0x183560;
     }
     // Module: meshsystem.dll
     public static class MeshsystemDll {
@@ -123,11 +123,11 @@ namespace CS2Dumper.Interfaces {
     }
     // Module: panoramauiclient.dll
     public static class PanoramauiclientDll {
-        public const nint PanoramaUIClient001 = 0x270710;
+        public const nint PanoramaUIClient001 = 0x26F710;
     }
     // Module: particles.dll
     public static class ParticlesDll {
-        public const nint ParticleSystemMgr003 = 0x65AEE0;
+        public const nint ParticleSystemMgr003 = 0x65AEC0;
     }
     // Module: pulse_system.dll
     public static class PulseSystemDll {
@@ -141,7 +141,7 @@ namespace CS2Dumper.Interfaces {
     }
     // Module: resourcesystem.dll
     public static class ResourcesystemDll {
-        public const nint ResourceSystem013 = 0x89230;
+        public const nint ResourceSystem013 = 0x89240;
     }
     // Module: scenefilecache.dll
     public static class ScenefilecacheDll {
@@ -150,9 +150,9 @@ namespace CS2Dumper.Interfaces {
     }
     // Module: scenesystem.dll
     public static class ScenesystemDll {
-        public const nint RenderingPipelines_001 = 0x675A00;
-        public const nint SceneSystem_002 = 0x91FB20;
-        public const nint SceneUtils_001 = 0x676760;
+        public const nint RenderingPipelines_001 = 0x6759E0;
+        public const nint SceneSystem_002 = 0x91FAE0;
+        public const nint SceneUtils_001 = 0x676740;
     }
     // Module: schemasystem.dll
     public static class SchemasystemDll {
@@ -173,10 +173,10 @@ namespace CS2Dumper.Interfaces {
     }
     // Module: soundsystem.dll
     public static class SoundsystemDll {
-        public const nint SoundBugBugService001_Client = 0x532C90;
-        public const nint SoundOpSystem001 = 0x532B70;
-        public const nint SoundOpSystemEdit001 = 0x532A80;
-        public const nint SoundSystem001 = 0x532470;
+        public const nint SoundBugBugService001_Client = 0x532C60;
+        public const nint SoundOpSystem001 = 0x532B40;
+        public const nint SoundOpSystemEdit001 = 0x532A50;
+        public const nint SoundSystem001 = 0x532440;
         public const nint VMixEditTool001 = 0x5941BBF;
     }
     // Module: steamaudio.dll
@@ -185,10 +185,10 @@ namespace CS2Dumper.Interfaces {
     }
     // Module: tier0.dll
     public static class Tier0Dll {
-        public const nint TestScriptMgr001 = 0x3A1960;
-        public const nint VEngineCvar007 = 0x3AC670;
-        public const nint VProcessUtils002 = 0x3A1820;
-        public const nint VStringTokenSystem001 = 0x3D3300;
+        public const nint TestScriptMgr001 = 0x4B89A0;
+        public const nint VEngineCvar007 = 0x4C7270;
+        public const nint VProcessUtils002 = 0x4B8860;
+        public const nint VStringTokenSystem001 = 0x4EDF00;
     }
     // Module: v8system.dll
     public static class V8systemDll {
@@ -204,6 +204,6 @@ namespace CS2Dumper.Interfaces {
     }
     // Module: worldrenderer.dll
     public static class WorldrendererDll {
-        public const nint WorldRendererMgr001 = 0x236D40;
+        public const nint WorldRendererMgr001 = 0x236D60;
     }
 }

@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-08 20:30:36.315262 UTC
+// 2026-12-17 06:33:23.931518800 UTC
 
 #![allow(non_upper_case_globals, unused)]
 
@@ -8,8 +8,8 @@ pub mod cs2_dumper {
         // Module: client.dll
         pub mod client_dll {
             pub const dwCSGOInput: usize = 0x2574560;
-            pub const dwEntityList: usize = 0x27145B0;
-            pub const dwGameEntitySystem: usize = 0x27145B0;
+            pub const dwEntityList: usize = 0x2714590;
+            pub const dwGameEntitySystem: usize = 0x2714590;
             pub const dwGameEntitySystem_highestEntityIndex: usize = 0x2120;
             pub const dwGameRules: usize = 0x255E3F8;
             pub const dwGlobalVars: usize = 0x222AAD0;
@@ -37,8 +37,8 @@ pub mod cs2_dumper {
             pub const dwNetworkGameClient_maxClients: usize = 0x240;
             pub const dwNetworkGameClient_serverTickCount: usize = 0x24C;
             pub const dwNetworkGameClient_signOnState: usize = 0x230;
-            pub const dwWindowHeight: usize = 0x9B42D4;
-            pub const dwWindowWidth: usize = 0x9B42D0;
+            pub const dwWindowHeight: usize = 0x9B42DC;
+            pub const dwWindowWidth: usize = 0x9B42D8;
         }
         // Module: inputsystem.dll
         pub mod inputsystem_dll {
@@ -50,7 +50,7 @@ pub mod cs2_dumper {
         }
         // Module: soundsystem.dll
         pub mod soundsystem_dll {
-            pub const dwSoundSystem: usize = 0x532470;
+            pub const dwSoundSystem: usize = 0x532440;
             pub const dwSoundSystem_engineViewData: usize = 0x6C;
         }
     }

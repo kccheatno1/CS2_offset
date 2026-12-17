@@ -79,11 +79,11 @@
     "MATCHFRAMEWORK_001": 1798272
   },
   "materialsystem2.dll": {
-    "FontManager_001": 1456352,
-    "MaterialUtils_001": 1359152,
-    "PostProcessingSystem_001": 1358944,
-    "TextLayout_001": 1359040,
-    "VMaterialSystem2_001": 1455408
+    "FontManager_001": 1587472,
+    "MaterialUtils_001": 1490224,
+    "PostProcessingSystem_001": 1490016,
+    "TextLayout_001": 1490112,
+    "VMaterialSystem2_001": 1586528
   },
   "meshsystem.dll": {
     "MeshSystem001": 1575600
@@ -104,10 +104,10 @@
     "PanoramaTextServices001": 2861520
   },
   "panoramauiclient.dll": {
-    "PanoramaUIClient001": 2557712
+    "PanoramaUIClient001": 2553616
   },
   "particles.dll": {
-    "ParticleSystemMgr003": 6663904
+    "ParticleSystemMgr003": 6663872
   },
   "pulse_system.dll": {
     "IPulseSystem_001": 2326816
@@ -118,16 +118,16 @@
     "VRenderDeviceMgrBackdoor001": 4408208
   },
   "resourcesystem.dll": {
-    "ResourceSystem013": 561712
+    "ResourceSystem013": 561728
   },
   "scenefilecache.dll": {
     "ResponseRulesCache001": 1168208,
     "SceneFileCache002": 1168504
   },
   "scenesystem.dll": {
-    "RenderingPipelines_001": 6773248,
-    "SceneSystem_002": 9567008,
-    "SceneUtils_001": 6776672
+    "RenderingPipelines_001": 6773216,
+    "SceneSystem_002": 9566944,
+    "SceneUtils_001": 6776640
   },
   "schemasystem.dll": {
     "SchemaSystem_001": 485136
@@ -145,20 +145,20 @@
     "customnavsystem001": 31032488
   },
   "soundsystem.dll": {
-    "SoundBugBugService001_Client": 5450896,
-    "SoundOpSystem001": 5450608,
-    "SoundOpSystemEdit001": 5450368,
-    "SoundSystem001": 5448816,
+    "SoundBugBugService001_Client": 5450848,
+    "SoundOpSystem001": 5450560,
+    "SoundOpSystemEdit001": 5450320,
+    "SoundSystem001": 5448768,
     "VMixEditTool001": 93592511
   },
   "steamaudio.dll": {
     "SteamAudio001": 3522976
   },
   "tier0.dll": {
-    "TestScriptMgr001": 3807584,
-    "VEngineCvar007": 3851888,
-    "VProcessUtils002": 3807264,
-    "VStringTokenSystem001": 4010752
+    "TestScriptMgr001": 4950432,
+    "VEngineCvar007": 5010032,
+    "VProcessUtils002": 4950112,
+    "VStringTokenSystem001": 5168896
   },
   "v8system.dll": {
     "Source2V8System001": 214928
@@ -170,6 +170,6 @@
     "VScriptManager010": 1303600
   },
   "worldrenderer.dll": {
-    "WorldRendererMgr001": 2321728
+    "WorldRendererMgr001": 2321760
   }
 }

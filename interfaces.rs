@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-08 20:30:36.315262 UTC
+// 2026-12-17 06:33:23.931518800 UTC
 
 #![allow(non_upper_case_globals, unused)]
 
@@ -95,11 +95,11 @@ pub mod cs2_dumper {
         }
         // Module: materialsystem2.dll
         pub mod materialsystem2_dll {
-            pub const FontManager_001: usize = 0x1638E0;
-            pub const MaterialUtils_001: usize = 0x14BD30;
-            pub const PostProcessingSystem_001: usize = 0x14BC60;
-            pub const TextLayout_001: usize = 0x14BCC0;
-            pub const VMaterialSystem2_001: usize = 0x163530;
+            pub const FontManager_001: usize = 0x183910;
+            pub const MaterialUtils_001: usize = 0x16BD30;
+            pub const PostProcessingSystem_001: usize = 0x16BC60;
+            pub const TextLayout_001: usize = 0x16BCC0;
+            pub const VMaterialSystem2_001: usize = 0x183560;
         }
         // Module: meshsystem.dll
         pub mod meshsystem_dll {
@@ -126,11 +126,11 @@ pub mod cs2_dumper {
         }
         // Module: panoramauiclient.dll
         pub mod panoramauiclient_dll {
-            pub const PanoramaUIClient001: usize = 0x270710;
+            pub const PanoramaUIClient001: usize = 0x26F710;
         }
         // Module: particles.dll
         pub mod particles_dll {
-            pub const ParticleSystemMgr003: usize = 0x65AEE0;
+            pub const ParticleSystemMgr003: usize = 0x65AEC0;
         }
         // Module: pulse_system.dll
         pub mod pulse_system_dll {
@@ -144,7 +144,7 @@ pub mod cs2_dumper {
         }
         // Module: resourcesystem.dll
         pub mod resourcesystem_dll {
-            pub const ResourceSystem013: usize = 0x89230;
+            pub const ResourceSystem013: usize = 0x89240;
         }
         // Module: scenefilecache.dll
         pub mod scenefilecache_dll {
@@ -153,9 +153,9 @@ pub mod cs2_dumper {
         }
         // Module: scenesystem.dll
         pub mod scenesystem_dll {
-            pub const RenderingPipelines_001: usize = 0x675A00;
-            pub const SceneSystem_002: usize = 0x91FB20;
-            pub const SceneUtils_001: usize = 0x676760;
+            pub const RenderingPipelines_001: usize = 0x6759E0;
+            pub const SceneSystem_002: usize = 0x91FAE0;
+            pub const SceneUtils_001: usize = 0x676740;
         }
         // Module: schemasystem.dll
         pub mod schemasystem_dll {
@@ -176,10 +176,10 @@ pub mod cs2_dumper {
         }
         // Module: soundsystem.dll
         pub mod soundsystem_dll {
-            pub const SoundBugBugService001_Client: usize = 0x532C90;
-            pub const SoundOpSystem001: usize = 0x532B70;
-            pub const SoundOpSystemEdit001: usize = 0x532A80;
-            pub const SoundSystem001: usize = 0x532470;
+            pub const SoundBugBugService001_Client: usize = 0x532C60;
+            pub const SoundOpSystem001: usize = 0x532B40;
+            pub const SoundOpSystemEdit001: usize = 0x532A50;
+            pub const SoundSystem001: usize = 0x532440;
             pub const VMixEditTool001: usize = 0x5941BBF;
         }
         // Module: steamaudio.dll
@@ -188,10 +188,10 @@ pub mod cs2_dumper {
         }
         // Module: tier0.dll
         pub mod tier0_dll {
-            pub const TestScriptMgr001: usize = 0x3A1960;
-            pub const VEngineCvar007: usize = 0x3AC670;
-            pub const VProcessUtils002: usize = 0x3A1820;
-            pub const VStringTokenSystem001: usize = 0x3D3300;
+            pub const TestScriptMgr001: usize = 0x4B89A0;
+            pub const VEngineCvar007: usize = 0x4C7270;
+            pub const VProcessUtils002: usize = 0x4B8860;
+            pub const VStringTokenSystem001: usize = 0x4EDF00;
         }
         // Module: v8system.dll
         pub mod v8system_dll {
@@ -207,7 +207,7 @@ pub mod cs2_dumper {
         }
         // Module: worldrenderer.dll
         pub mod worldrenderer_dll {
-            pub const WorldRendererMgr001: usize = 0x236D40;
+            pub const WorldRendererMgr001: usize = 0x236D60;
         }
     }
 }

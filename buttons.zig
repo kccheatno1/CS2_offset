@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-08 20:30:36.315262 UTC
+// 2026-12-17 06:33:23.931518800 UTC
 
 pub const cs2_dumper = struct {
     // Module: client.dll
